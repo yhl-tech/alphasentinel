@@ -1,0 +1,45 @@
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# Database
+sqlalchemy==2.0.36
+asyncpg==0.29.0
+alembic==1.13.3
+
+# Cache
+redis==5.1.1
+
+# HTTP & Crawling
+httpx==0.27.2
+aiohttp==3.10.10
+requests==2.32.3
+playwright==1.47.0
+beautifulsoup4==4.12.3
+lxml==5.3.0
+
+# Task Scheduling
+apscheduler==3.10.4
+
+# LLM
+anthropic==0.37.1
+openai==1.51.2  # DeepSeek uses OpenAI-compatible API
+
+# Technical Analysis
+pandas==2.2.3
+numpy==1.26.4
+# pandas-ta 已不再需要(V3.1指标全部手动计算,回测/实盘行为一致)
+
+# Utils
+python-dotenv==1.0.1
+loguru==0.7.2
+tenacity==9.0.0
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+
+# Execution (仅实盘需要,纸面模式不用装)
+# ccxt==4.4.0

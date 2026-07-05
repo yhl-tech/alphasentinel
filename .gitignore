@@ -1,0 +1,9 @@
+# 密钥与本地状态 —— 永远不要提交或打包
+.env
+*.env
+!.env.example
+data/
+logs/*.log
+__pycache__/
+*.pyc
+*.bak
